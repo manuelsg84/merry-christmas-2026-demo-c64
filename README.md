@@ -8,7 +8,7 @@ Demo navideña de dos escenas para Commodore 64 (PAL), en ensamblador 6502. *[En
 ## Cómo verla
 
 Descarga el ZIP desde **Releases** y arrastra a [VICE](https://vice-emu.sourceforge.io/) el disco (`.d64`), la cinta (`.tap`) o el programa (`.prg`).
-En un C64: `LOAD"NAVIDAD26",8,1` y `RUN`. De momento solo se ha probado en VICE.
+En un C64: `LOAD"NAVIDAD26",8,1` y `RUN`. El programa (`.prg`) está probado en un Ultimate 64 Elite II; el disco y la cinta, de momento, solo en VICE.
 
 | Control | Acción |
 |---|---|
@@ -57,7 +57,7 @@ Licencia [MIT](LICENSE).
 
 A two-scene Christmas demo for the Commodore 64 (PAL), written in 6502 assembly.
 
-**Running it:** download the ZIP from **Releases** and drop the disk (`.d64`), tape (`.tap`) or program (`.prg`) onto [VICE](https://vice-emu.sourceforge.io/). On a C64: `LOAD"NAVIDAD26",8,1`, then `RUN`. So far it has only been tested in VICE.
+**Running it:** download the ZIP from **Releases** and drop the disk (`.d64`), tape (`.tap`) or program (`.prg`) onto [VICE](https://vice-emu.sourceforge.io/). On a C64: `LOAD"NAVIDAD26",8,1`, then `RUN`. The program (`.prg`) has been tested on an Ultimate 64 Elite II; the disk and tape versions, so far, only in VICE.
 
 **Controls:** SPACE switches scene, F1 shows the credits, joystick in port 2.
 
