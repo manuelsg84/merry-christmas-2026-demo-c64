@@ -1,0 +1,13 @@
+build/
+dist/
+__pycache__/
+
+# versiones de una sola escena y textos del video: solo en local
+otras.mk
+src/main.asm
+src/music.asm
+assets/music_data.asm
+tools/make_music.py
+tools/make_music_original.py
+tools/make_music_space.py
+youtube/

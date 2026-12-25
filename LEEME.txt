@@ -1,0 +1,14 @@
+FELIZ NAVIDAD 2026 - demo para Commodore 64 (PAL) / Christmas demo for the C64 (PAL)
+Manuel Sánchez, con la ayuda de Claude / with help from Claude
+
+ESPAÑOL
+  Disco:  LOAD"NAVIDAD26",8,1   y después RUN
+  Cinta:  LOAD   (o SHIFT + RUN/STOP). Tarda unos 2 minutos y medio
+  VICE:   arrastra cualquiera de los tres archivos a la ventana del emulador
+  ESPACIO cambia de escena, F1 muestra los créditos. Joystick en el puerto 2.
+
+ENGLISH
+  Disk:   LOAD"NAVIDAD26",8,1   then RUN
+  Tape:   LOAD   (or SHIFT + RUN/STOP). It takes about two and a half minutes
+  VICE:   drop any of the three files onto the emulator window
+  SPACE switches scene, F1 shows the credits. Joystick in port 2.
